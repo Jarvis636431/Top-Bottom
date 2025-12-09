@@ -1,0 +1,5 @@
+{
+  "name": "Hang-to-La Tier Maker",
+  "description": "A dynamic tier list creator allowing users to rank text and images from 'Hang' (Best) to 'La' (Worst) using drag and drop.",
+  "requestFramePermissions": []
+}
